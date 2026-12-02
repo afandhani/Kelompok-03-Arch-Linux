@@ -37,9 +37,3 @@ RETURN count(r) AS hak_siswa_dkv_sesudah;
 MATCH (a:Aplikasi {id: 7})
 RETURN count(a) AS sisa_data_uji;
 
-// Hasil pengujian:
-//   jumlah_aplikasi_sebelum = 7
-//   hak_siswa_dkv_sebelum   = 5
-//   jumlah_aplikasi_sesudah = 6
-//   hak_siswa_dkv_sesudah   = 4
-//   sisa_data_uji           = 0
