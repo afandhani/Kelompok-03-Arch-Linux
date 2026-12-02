@@ -1,13 +1,6 @@
 // =====================================================================
 // Modul 13 | 01_constraints.cypher
 // Tujuan : membuat batasan unik dan index sebelum pemuatan data.
-//
-// Jalankan lebih dahulu agar:
-//   1. setiap simpul memiliki identitas yang pasti;
-//   2. MERGE tidak menghasilkan simpul ganda;
-//   3. pencarian berdasarkan id dan email memakai index.
-//
-// Neo4j 5.26 Community mendukung seluruh perintah di berkas ini.
 // =====================================================================
 
 // ---------------------------------------------------------------------
