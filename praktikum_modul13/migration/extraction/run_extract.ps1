@@ -2,12 +2,6 @@
 # Pembungkus ekstraksi PostgreSQL -> CSV
 # Menjalankan migration/extraction/extract.sql dari akar repositori
 # agar path keluaran CSV selalu tepat.
-#
-# Contoh:
-#   powershell -ExecutionPolicy Bypass -File migration/extraction/run_extract.ps1 `
-#     -User nexora -Database nexora_modul11 -Port 5433
-#
-# Kata sandi akan diminta oleh psql. Skrip ini tidak menyimpan kata sandi.
 # =====================================================================
 
 [CmdletBinding()]
