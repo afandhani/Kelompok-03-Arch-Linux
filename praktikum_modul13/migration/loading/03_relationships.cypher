@@ -1,14 +1,7 @@
 // =====================================================================
 // Modul 13 | 03_relationships.cypher
 // Tujuan : memuat 56 hubungan dari 6 berkas CSV.
-//
-// Prasyarat: 02_nodes.cypher sudah dijalankan. Hubungan dibentuk dengan
-// mencocokkan id simpul asal dan tujuan, bukan berdasarkan urutan baris.
-//
-// Semua hubungan memakai MERGE agar pemuatan ulang tidak menggandakan
-// data. Untuk MEMBUKA, kunci idempotensi adalah id_aktivitas yang
-// dibentuk dari id_sesi dan waktu_akses.
-// =====================================================================
+//======================================================================
 
 // ---------------------------------------------------------------------
 // 1. Perangkat -> Lab (10 hubungan)
