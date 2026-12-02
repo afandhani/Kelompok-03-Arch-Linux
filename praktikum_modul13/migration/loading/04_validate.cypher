@@ -3,9 +3,6 @@
 // Tujuan : memeriksa jumlah, duplikasi, data yatim, dan kesesuaian
 //          nilai setelah pemuatan.
 //
-// Jalankan setelah 03_relationships.cypher.
-// Setiap bagian diberi komentar nilai pembanding agar mudah
-// dicocokkan dengan tangkapan layar.
 // =====================================================================
 
 // ---------------------------------------------------------------------
