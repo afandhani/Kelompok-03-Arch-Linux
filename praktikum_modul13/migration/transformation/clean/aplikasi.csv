@@ -1,0 +1,7 @@
+id,nama,kategori,model_lisensi,butuh_gpu,os_didukung,min_ram_gb,ekstensi_rekomendasi,driver
+1,Blender,Desain 3D,open source,true,Windows;Linux,16,,
+2,Adobe Photoshop,Desain Grafis,langganan,true,Windows,16,,
+3,Adobe Illustrator,Desain Grafis,langganan,false,Windows,8,,
+4,Visual Studio Code,Pemrograman,gratis,false,Windows;Linux,4,PostgreSQL;Python;GitLens,
+5,DBeaver,Basis Data,gratis,false,Windows;Linux,4,,PostgreSQL;MySQL;MariaDB
+6,Web Browser,Umum,gratis,false,Windows;Linux,4,,

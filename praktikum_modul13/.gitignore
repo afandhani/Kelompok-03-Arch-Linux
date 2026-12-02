@@ -1,0 +1,31 @@
+# Kredensial
+.env
+*.env.local
+
+# Data Neo4j
+neo4j-data/
+*.log
+logs/
+
+# Keluaran antara
+migration/extraction/raw/*.csv
+migration/transformation/clean/*.csv
+migration/transformation/clean/_manifest.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dokumen sementara
+~$*.docx
+~$*.xlsx
+*.tmp

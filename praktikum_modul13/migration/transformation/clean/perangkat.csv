@@ -1,0 +1,11 @@
+id,nama,os,status,cpu,ram_gb,gpu,storage_tipe,storage_gb,monitor_resolusi,monitor_inch,kalibrasi_warna,periferal,virtualisasi,docker_terpasang,jaringan_kecepatan_mbps,ip_statis,mode_kiosk,terhubung_katalog
+1,DKV-01,Windows,online,Intel Core i7-12700,32,NVIDIA RTX 3060 12GB,NVMe SSD,1000,2560x1440,27,true,Pen Tablet;Colorimeter,,,,,,
+2,DKV-02,Windows,offline,Intel Core i7-12700,32,NVIDIA RTX 3060 12GB,NVMe SSD,1000,2560x1440,27,true,Pen Tablet;Colorimeter,,,,,,
+3,DKV-03,Linux,online,Intel Core i7-12700,32,NVIDIA RTX 3060 12GB,NVMe SSD,1000,2560x1440,27,true,Pen Tablet;Colorimeter,,,,,,
+4,RPL-01,Linux,online,Intel Core i5-12400,16,,SSD SATA,512,,,,,true,true,1000,true,,
+5,RPL-02,Linux,bermasalah,Intel Core i5-12400,16,,SSD SATA,512,,,,,true,true,1000,true,,
+6,RPL-03,Windows,online,Intel Core i5-12400,16,,SSD SATA,512,,,,,true,true,1000,true,,
+7,RPL-04,Windows,offline,Intel Core i5-12400,16,,SSD SATA,512,,,,,true,true,1000,true,,
+8,PERPUS-01,Windows,online,Intel Core i3-10100,8,,HDD,500,,,,,,,,,true,true
+9,PERPUS-02,Windows,bermasalah,Intel Core i3-10100,8,,HDD,500,,,,,,,,,true,true
+10,MULTI-01,Windows,bermasalah,Intel Core i9-13900K,64,NVIDIA RTX 4070 12GB,NVMe SSD,2000,3840x2160,32,true,Capture Card;Audio Interface,,,,,,
