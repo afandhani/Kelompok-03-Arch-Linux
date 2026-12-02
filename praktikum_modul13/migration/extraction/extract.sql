@@ -3,21 +3,6 @@
 -- Proyek    : Nexora Education
 -- Sumber    : PostgreSQL 18, basis data nexora_modul11, skema nexora
 -- Keluaran  : 12 berkas CSV di migration/extraction/raw/
---
--- Prinsip:
---   1. Koneksi hanya membaca (READ ONLY) dan memakai satu snapshot
---      (REPEATABLE READ) agar seluruh berkas konsisten.
---   2. Satu berkas untuk satu jenis simpul atau hubungan.
---   3. Kolom password_hash TIDAK diekspor.
---   4. log_aktivitas TIDAK diekspor karena tetap di PostgreSQL.
---
--- Cara menjalankan (dari akar repositori):
---   psql -h localhost -p 5433 -U nexora -d nexora_modul11 `
---        -v ON_ERROR_STOP=1 -f migration/extraction/extract.sql
---
--- Atau gunakan pembungkus:
---   powershell -ExecutionPolicy Bypass `
---     -File migration/extraction/run_extract.ps1 -Port 5433
 -- =====================================================================
 
 \set ON_ERROR_STOP on
