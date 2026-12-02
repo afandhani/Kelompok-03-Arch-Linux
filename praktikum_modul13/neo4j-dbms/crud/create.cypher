@@ -5,9 +5,6 @@
 // Data uji:
 //   Aplikasi id 7, nama Figma, kategori Desain Grafis,
 //   diberikan kepada kelompok Siswa DKV.
-//
-// MERGE dipakai agar skrip aman dijalankan ulang. Pada demonstrasi
-// pertama, perintah ini menghasilkan 1 simpul dan 1 hubungan baru.
 // =====================================================================
 
 // ---------------------------------------------------------------------
@@ -54,8 +51,3 @@ RETURN count(a) AS jumlah_aplikasi_sesudah;
 MATCH (:KelompokAkses {nama: 'Siswa DKV'})-[r:BOLEH_MENGAKSES]->(:Aplikasi)
 RETURN count(r) AS hak_siswa_dkv_sesudah;
 
-// Hasil pengujian:
-//   jumlah_aplikasi_sebelum   = 6
-//   hak_siswa_dkv_sebelum     = 4
-//   jumlah_aplikasi_sesudah   = 7
-//   hak_siswa_dkv_sesudah     = 5

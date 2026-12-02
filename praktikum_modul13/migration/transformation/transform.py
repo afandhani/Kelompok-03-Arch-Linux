@@ -1,22 +1,6 @@
 #!/usr/bin/env python3
 # =====================================================================
 # Modul 13 | Transformasi CSV mentah -> CSV siap muat Neo4j
-# Proyek    : Nexora Education
-#
-# Masukan   : migration/extraction/raw/*.csv
-# Keluaran  : migration/transformation/clean/*.csv
-#             migration/transformation/clean/_manifest.json
-#
-# Pekerjaan:
-#   1. Meratakan atribut JSONB perangkat dan aplikasi.
-#   2. Menggabungkan atribut subtipe pengguna (sudah dilakukan di SQL).
-#   3. Mengubah boolean, bilangan, daftar, dan waktu ke bentuk yang
-#      dapat dibaca oleh LOAD CSV Neo4j.
-#   4. Menghitung durasi_menit dari selisih waktu login dan logout.
-#   5. Memeriksa jumlah baris, keunikan id, dan keutuhan titik akhir
-#      hubungan sebelum data dimuat.
-#
-# Skrip ini hanya memakai pustaka standar Python 3.10+.
 # =====================================================================
 
 from __future__ import annotations

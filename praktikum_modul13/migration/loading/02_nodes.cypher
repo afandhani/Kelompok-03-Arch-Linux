@@ -1,15 +1,6 @@
 // =====================================================================
 // Modul 13 | 02_nodes.cypher
 // Tujuan : memuat 40 simpul dari 6 berkas CSV.
-//
-// Prasyarat:
-//   1. 01_constraints.cypher sudah dijalankan.
-//   2. Berkas CSV berada di folder import Neo4j.
-//      Pada docker-compose.yml, folder migration/transformation/clean
-//      dipasang ke /var/lib/neo4j/import, sehingga URL file:///lab.csv
-//      menunjuk ke berkas clean/lab.csv.
-//
-// Semua pemuatan memakai MERGE pada properti id agar aman diulang.
 // =====================================================================
 
 // ---------------------------------------------------------------------
