@@ -1,0 +1,50 @@
+{
+  "dibuat_pada": "2026-12-02T18:47:11+07:00",
+  "source": "PostgreSQL 18 / nexora_modul11 / skema nexora",
+  "raw_rows": {
+    "lab": 4,
+    "perangkat": 10,
+    "pengguna": 8,
+    "kelompok_akses": 5,
+    "aplikasi": 6,
+    "sesi": 7,
+    "berada_di": 10,
+    "tergabung": 8,
+    "boleh_mengakses": 19,
+    "dilakukan_oleh": 7,
+    "di_perangkat": 7,
+    "membuka": 5
+  },
+  "clean_rows": {
+    "lab": 4,
+    "perangkat": 10,
+    "pengguna": 8,
+    "kelompok_akses": 5,
+    "aplikasi": 6,
+    "sesi": 7,
+    "berada_di": 10,
+    "tergabung": 8,
+    "boleh_mengakses": 19,
+    "dilakukan_oleh": 7,
+    "di_perangkat": 7,
+    "membuka": 5
+  },
+  "raw_total_rows": 72,
+  "projected_rows": 64,
+  "nodes": 40,
+  "relationships": 56,
+  "checksums": {
+    "aplikasi.csv": "5272aca07e8751b3cb453faf8509f8f478d9fef8138b1787c03e7c7ef77e31b5",
+    "berada_di.csv": "b116c530957357088c8b1dde868320b413cf4ded4bba3ffb691f1667c07c2d5b",
+    "boleh_mengakses.csv": "9fd11892bb70d8bcb9965de7c8b2ef942e4760e62222c44cf996b787d5a0e1a9",
+    "di_perangkat.csv": "c9016dd59e311bf6f6c5f52ecf12d5e913a7567fc1eb30481911d4ed95ae81ab",
+    "dilakukan_oleh.csv": "32ac33b88dfa885535560526c5ebfc227599ed07bf79cd80d0d7a94b8e5400ce",
+    "kelompok_akses.csv": "c510420c71b8f83c89863a8fd8117eb7002255005b2f2b5094011391afa6df73",
+    "lab.csv": "2c856840277397968f88614e44e6b3103361e398c55329fcecbcf8cbf4c72c45",
+    "membuka.csv": "5d655ddc0400125bb7fa5ed49544bd9863b37b203e10921816858a001184f34d",
+    "pengguna.csv": "7c9e6f61b0261ffd3a9c0e13ac966f71ecfac0d03eed3a16802c95e818cbfd5a",
+    "perangkat.csv": "be7864b2d81640760552c11c493368305b78c6acaec0b018ac577aba45fe30b6",
+    "sesi.csv": "ebb34feb4386f51afac5286588848e15003e239d2a9078622e4be7f0b4f92ac0",
+    "tergabung.csv": "58cbaa13ab2413eba6705c085118db6897557ec01b619fb8d6a44154d09521ef"
+  }
+}
