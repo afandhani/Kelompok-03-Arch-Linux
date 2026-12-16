@@ -1,0 +1,8 @@
+# Data Neo4j lokal (jangan di-commit)
+target-db/neo4j-data/
+
+# Kredensial lokal
+target-db/.env
+
+# Berkas sementara
+*.log
