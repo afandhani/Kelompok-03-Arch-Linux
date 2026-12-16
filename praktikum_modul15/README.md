@@ -66,8 +66,8 @@ praktikum_modul15/
 ├── evidence/                     # 4 screenshot CRUD Neo4j Browser
 └── docs/
     ├── lembar_kerja_modul_15.md
-    ├── laporan-modul15.docx        # laporan format Modul 14
-    ├── laporan-modul15.pdf         # hasil ekspor untuk pratinjau
+    ├── laporan-modul15.docx        
+    ├── laporan-modul15.pdf         
     └── alur-demo.md
 ```
 
