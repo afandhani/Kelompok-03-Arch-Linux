@@ -142,10 +142,4 @@ Semua skrip sudah diuji pada 16 Desember 2026 dan berakhir pada kondisi awal
 | `UPDATE` | `SET p.status = 'offline'` | status DKV-01 menjadi offline | `evidence/03-update.png` |
 | `DELETE` | `DETACH DELETE a` | Figma terhapus, 40 simpul/56 hubungan | `evidence/04-delete.png` |
 
-## 6. Checklist luaran Modul 15
 
-- [x] Dokumen/diagram rancangan database berbasis proses bisnis (`design/`)
-- [x] Skrip pembuatan database proyek: PostgreSQL (`postgresql/`) dan Neo4j (`target-db/structure/`)
-- [x] Skrip dan bukti CRUD pada DBMS tujuan (`target-db/crud/`, `evidence/`)
-- [x] Lembar Kerja Modul 15 terisi (`docs/lembar_kerja_modul_15.md`)
-- [x] Repositori rapi dan siap presentasi
