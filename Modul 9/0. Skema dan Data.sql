@@ -176,3 +176,4 @@ INSERT INTO log_aktivitas (waktu, aksi, hasil, id_pengguna) VALUES
  ('2026-10-14 14:55:00', 'login admin', 'berhasil', 1),
  ('2026-10-14 15:00:00', 'tambah hak akses Siswa RPL -> DBeaver', 'berhasil', 1),
  ('2026-10-14 15:10:00', 'tambah perangkat RPL-04 ke Lab RPL', 'berhasil', 1);
+
