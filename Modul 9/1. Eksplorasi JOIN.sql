@@ -27,4 +27,3 @@ SELECT l.id_lab,
 FROM lab_komputer l
 LEFT JOIN perangkat p ON p.id_lab = l.id_lab
 GROUP BY l.id_lab, l.nama_lab;
-
