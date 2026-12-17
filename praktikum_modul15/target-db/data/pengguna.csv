@@ -1,0 +1,9 @@
+id,nama,email,tipe,status_aktif,hak_akses_perangkat,nip,mata_pelajaran,nis,kelas
+1,Budi Santoso,budi.admin@nexora.test,admin,true,Penuh (semua lab),,,,
+2,Siti Rahma,siti.guru@nexora.test,guru,true,,198501012010011001,Pemrograman Dasar,,
+3,Agus Wibowo,agus.guru@nexora.test,guru,true,,198702022011012002,Desain Grafis,,
+4,Rina Lestari,rina.dkv@nexora.test,siswa,true,,,,2601001,X DKV 1
+5,Putri Ayu,putri.dkv@nexora.test,siswa,true,,,,2601002,X DKV 1
+6,Dimas Pratama,dimas.rpl@nexora.test,siswa,true,,,,2601003,X RPL 1
+7,Eko Saputra,eko.rpl@nexora.test,siswa,true,,,,2601004,X RPL 1
+11,Fajar Nugraha,fajar.animasi@nexora.test,siswa,true,,,,2601005,X Animasi 1

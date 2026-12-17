@@ -114,3 +114,4 @@ CALL sp_refresh_rekap(NULL);
 DESCRIBE rekap_status_lab;
 SHOW CREATE TABLE rekap_status_lab;
 SHOW TRIGGERS;
+
